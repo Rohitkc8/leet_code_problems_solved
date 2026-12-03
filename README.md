@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
 | [0821-shortest-distance-to-a-character](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0821-shortest-distance-to-a-character) |
 | [0904-fruit-into-baskets](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0904-fruit-into-baskets) |
+| [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
+| [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0841-keys-and-rooms) |
+| [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1091-shortest-path-in-binary-matrix) |
