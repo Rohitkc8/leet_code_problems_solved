@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0821-shortest-distance-to-a-character](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0821-shortest-distance-to-a-character) |
 | [0904-fruit-into-baskets](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0904-fruit-into-baskets) |
 | [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
+| [0931-minimum-falling-path-sum](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0931-minimum-falling-path-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
 | [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
+| [0931-minimum-falling-path-sum](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
+| [0931-minimum-falling-path-sum](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1137-n-th-tribonacci-number) |
 | [1162-as-far-from-land-as-possible](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1162-as-far-from-land-as-possible) |
