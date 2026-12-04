@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0292-nim-game) |
+| [0412-fizz-buzz](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0628-maximum-product-of-three-numbers) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0567-permutation-in-string) |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0657-robot-return-to-origin) |
 | [1094-car-pooling](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1094-car-pooling) |
 ## Heap (Priority Queue)
