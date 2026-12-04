@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0463-island-perimeter) |
+| [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0567-permutation-in-string) |
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0771-jewels-and-stones) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 | [1021-remove-outermost-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1021-remove-outermost-parentheses) |
 ## Greedy
 |  |
@@ -522,4 +525,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0139-word-break) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
