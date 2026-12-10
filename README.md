@@ -369,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 | [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1254-number-of-closed-islands) |
 | [1631-path-with-minimum-effort](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1631-path-with-minimum-effort) |
@@ -496,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1254-number-of-closed-islands) |
 | [1631-path-with-minimum-effort](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1631-path-with-minimum-effort) |
@@ -510,16 +513,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 ## Bipartite Graph
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0886-possible-bipartition) |
 ## Topological Sort
 |  |
 | ------- |
