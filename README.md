@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
 | [0821-shortest-distance-to-a-character](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0821-shortest-distance-to-a-character) |
 | [0881-boats-to-save-people](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0881-boats-to-save-people) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
 | [0909-snakes-and-ladders](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0931-minimum-falling-path-sum) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [0931-minimum-falling-path-sum](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1137-n-th-tribonacci-number) |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0802-find-eventual-safe-states) |
@@ -434,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0216-combination-sum-iii) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [1219-path-with-maximum-gold](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1219-path-with-maximum-gold) |
 ## Memoization
 |  |
@@ -441,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [1137-n-th-tribonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
@@ -591,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0127-word-ladder) |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 ## Newton's Method
 |  |
 | ------- |
@@ -635,4 +642,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0881-boats-to-save-people) |
+## Heuristic Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
+## A* Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 <!---LeetCode Topics End-->
