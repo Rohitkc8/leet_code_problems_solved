@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0169-majority-element) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3110-score-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3074-apple-redistribution-into-boxes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -360,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3074-apple-redistribution-into-boxes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
