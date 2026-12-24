@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
