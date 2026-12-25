@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1137-n-th-tribonacci-number) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0187-repeated-dna-sequences) |
 | [0260-single-number-iii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0672-bulb-switcher-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
 | [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
@@ -480,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0419-battleships-in-a-board](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
