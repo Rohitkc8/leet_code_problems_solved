@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2409-count-days-spent-together](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2409-count-days-spent-together) |
 | [3870-count-commas-in-range](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3120-count-the-number-of-special-characters-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1094-car-pooling) |
 | [2295-replace-elements-in-an-array](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
