@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0503-next-greater-element-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1021-remove-outermost-parentheses) |
 ## Greedy
 |  |
@@ -636,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0503-next-greater-element-ii) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
