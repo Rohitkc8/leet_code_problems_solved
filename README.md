@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0740-delete-and-earn) |
 | [0773-sliding-puzzle](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0778-swim-in-rising-water) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/1021-remove-outermost-parentheses) |
 ## Greedy
 |  |
@@ -654,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Rohitkc8/leet_code_problems_solved/tree/master/0739-daily-temperatures) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
